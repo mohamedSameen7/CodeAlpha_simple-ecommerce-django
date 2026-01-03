@@ -1,0 +1,9 @@
+<h2>Checkout</h2>
+
+<form method="post">
+    {% csrf_token %}
+    <input name="name" placeholder="Name" required><br><br>
+    <input name="email" type="email" placeholder="Email" required><br><br>
+    <textarea name="address" placeholder="Address" required></textarea><br><br>
+    <button type="submit">Place Order</button>
+</form>

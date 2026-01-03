@@ -1,0 +1,10 @@
+<h1>Product List</h1>
+
+{% for product in products %}
+  <div>
+    <h2>{{ product.name }}</h2>
+    <p>Price: ₹{{ product.price }}</p>
+    <p>{{ product.description }}</p>
+    <a href="{% url 'add_to_cart' product.id %}">Add to Cart</a>
+  </div>
+{% endfor %}
